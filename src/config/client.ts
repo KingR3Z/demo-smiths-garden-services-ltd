@@ -45,12 +45,10 @@ export const client = {
     { before: "/images/drive-before.jpg", after: "/images/drive-after.jpg", label: "Driveway" },
   ] as { before: string; after: string; label: string }[],
   reviews: [
-    { name: "Sarah M.", rating: 5, text: "Absolutely fantastic work. Professional from start to finish. Couldn't recommend more highly.", date: "2 weeks ago", badge: "Local Guide" },
-    { name: "James T.", rating: 5, text: "Brilliant job. They understood exactly what we wanted and delivered beyond expectations.", date: "1 month ago" },
-    { name: "Karen D.", rating: 5, text: "Best in the area. Transformed our garden into something we're genuinely proud of.", date: "3 weeks ago", badge: "Local Guide" },
-    { name: "David R.", rating: 5, text: "From consultation to completion, everything was handled professionally. Fair pricing throughout.", date: "2 months ago" },
-    { name: "Emma W.", rating: 5, text: "Beautiful results. They delivered exactly what we asked for with a stunning finish.", date: "1 month ago" },
-    { name: "Paul H.", rating: 5, text: "Outstanding quality. Neighbours keep stopping to compliment the work. Highly recommended.", date: "3 weeks ago", badge: "Local Guide" },
+    { name: "Anthony Tremble", rating: 5, text: "Thanks Antony, lovely dealing with you.", date: "2 years ago" },
+    { name: "Rebecca Theobald", rating: 5, text: "Great work!! Very happy customer 😁 …", date: "2 years ago", badge: "Local Guide" },
+    { name: "Paulina Tutalak", rating: 1, text: "Job was arranged and paid in April and since then till august they dont answer calls or reply on messages I sent. I will have to start claim against them. Would not recommend to anyone", date: "3 years ago" },
+    { name: "MARTIN HUMBLEY", rating: 1, text: "Very poor customer service, and disappointed with attitude of the contractor. Was failed to be kept informed on job progress and had to chase up the company for updates. The work that was completed was acceptable however was not completed in a reasonable timescale.", date: "5 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
   seo: {
     title: "Smiths Garden Services Ltd | Professional Gardener in Aylesbury",
